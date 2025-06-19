@@ -2,7 +2,7 @@
 
 ## 1.1 Namen projekta
 
-Projekt ParkingMate je prototip spletne platforme in mobilne aplikacije za podporo voznikom pri iskanju prostih parkirnih mest v Ljubljani. Razvit je bil v okviru študijskega programa na Fakulteti za elektrotehniko, računalništvo in informatiko. Namen projekta je omogočiti uporabnikom enostavno iskanje parkirnih mest z informacijami o razpoložljivosti, oddaljenosti, ceni, tipu parkirišča ter enoti plačila, s čimer se zmanjšuje čas iskanja in izogiba prometni gneči v urbanem okolju.
+Projekt ParkingMate je prototip spletne platforme in namizne aplikacije za podporo voznikom pri iskanju prostih parkirnih mest v Ljubljani. Razvit je bil v okviru študijskega programa na Fakulteti za elektrotehniko, računalništvo in informatiko. Namen projekta je omogočiti uporabnikom enostavno iskanje parkirnih mest z informacijami o razpoložljivosti, oddaljenosti, ceni, tipu parkirišča ter enoti plačila, s čimer se zmanjšuje čas iskanja in izogiba prometni gneči v urbanem okolju.
 
 **Skupine uporabnikov:**
 - **Končni uporabniki (vozniki):** uporabljajo spletno ali mobilno aplikacijo za iskanje prostih parkirnih mest, preverjanje zasedenosti, lokacije in dodatnih informacij (npr. vrste parkirišča ali cena).
