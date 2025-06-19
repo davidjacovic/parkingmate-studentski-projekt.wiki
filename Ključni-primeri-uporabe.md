@@ -2,84 +2,88 @@
 
 V nadaljevanju je predstavljenih pet najpogostejših načinov uporabe aplikacije ParkingMate, ki omogočajo uporabnikom interakcijo s platformo za iskanje in upravljanje parkirnih mest v Ljubljani. Vsak primer je strukturiran kot tutorial: vključuje cilj uporabnika, korake uporabe ter rezultat.
 
+---
+
 ### Primer 1: Prijava v sistem
 
 **Kaj želi uporabnik narediti:**  
 Dostopati do funkcionalnosti sistema (npr. pregled parkirišč, plačilo, ocene).
-**Koraki izvedbe:**
-1. Na začetni strani klikne na »Prijava« ali »R«.
-2. Pri registraciji izpolni naslednja polja:
-   - Ime
-   - Priimek
-   - Uporabniško ime
-   - E-naslov
-   - Geslo
-   - Telefonska številka
-   - Registrska tablica vozila
-   - Številka kreditne kartice *(opcijsko)*
-3. Po potrditvi obrazca se uporabniški račun ustvari.
-4. Pri naslednjih prijavah se vpiše z uporabniškim imenom in geslom.
-5. Po uspešni prijavi je preusmerjen na uporabniški nadzorni panel.
+
+**Koraki izvedbe:**  
+1. Uporabnik obišče spletno stran ParkingMate.  
+2. Klikne na gumb »Prijava«.  
+3. Vnese svoj e-naslov in geslo.  
+4. Klikne »Prijavi se«.
 
 **Rezultat:**  
-Uporabnik lahko dostopa do zemljevida, pregleda zgodovino plačil, oddaja ocene in uporablja filtriranje parkirnih mest.
+Uporabnik je uspešno prijavljen in preusmerjen na nadzorno ploščo z dostopom do naprednih funkcionalnosti.
 
-### Primer 2: Iskanje prostega parkirnega mesta
+---
+
+### Primer 2: Iskanje parkirišč v bližini
 
 **Kaj želi uporabnik narediti:**  
-Najti najbližje prosto parkirišče v svoji okolici.
-**Koraki izvedbe:**
-1. Uporabnik mora biti prijavljen v sistem.
-2. Sistem pridobi uporabnikovo lokacijo in samodejno prikaže najbližje parkirno mesto.
-3. Uporabnik klikne na gumb »Parkirišča v bližini«.
-4. Prikaže se interaktivni zemljevid z označenimi prostimi parkirišči v radiju 2 km.
-5. Uporabnik lahko klikne na posamezno parkirišče za več informacij.
+Najti parkirna mesta znotraj 2 km od svoje trenutne lokacije.
+
+**Koraki izvedbe:**  
+1. Uporabnik odpre zavihek »Parkirišča v bližini«.  
+2. Brskalnik zahteva dovoljenje za uporabo lokacije.  
+3. Sistem pridobi uporabnikovo lokacijo in prikaže zemljevid.  
+4. Na zemljevidu so prikazana razpoložljiva parkirišča znotraj radija.  
+5. Zeleni marker označuje najbližje prosto parkirišče.
 
 **Rezultat:**  
-Uporabnik vidi najbližje parkirišče ter s pomočjo gumba dostopa do zemljevida s prikazom vseh prostih parkirnih mest v krogu 2 km. 
+Uporabnik vidi najbližja razpoložljiva parkirišča in lahko klikne na posamezno lokacijo za podrobnosti.
 
-### Primer 3: Plačilo parkirnine prek aplikacije
+---
+
+### Primer 3: Plačilo parkirnine
 
 **Kaj želi uporabnik narediti:**  
-Plačati parkirnino za izbrano parkirišče.
-**Koraki izvedbe:**
-1. Uporabnik klikne na gumb »Plačaj parking«.
-2. Izbere parkirišče, ki ga želi plačati (ime parkirnega mesta), vnese podatke o kreditni kartici, registrsko tablico in izbere trajanje parkiranja v urah.
-3. S klikom na gumb »Plačaj« potrdi in izvede plačilo.
-4. Uporabnik prejme informacijo o trajanju plačila, zapis pa se shrani v zgodovino plačil.
+Plačati parkirnino prek aplikacije za izbrano parkirišče.
+
+**Koraki izvedbe:**  
+1. Uporabnik odpre zavihek »Plačaj parkirnino«.  
+2. V iskalno polje vpiše ime parkirišča in izbere predlog.  
+3. Izbere želeno tarifo in trajanje parkiranja.  
+4. Vnese številko kartice in registrsko tablico.  
+5. Klikne gumb »Plačaj«.  
+6. Na desni strani se prikaže aktivno plačilo z odštevanjem časa.
 
 **Rezultat:**  
-Parkirnina je uspešno plačana. Uporabniku se prikaže potrditveno sporočilo, plačilo pa se zabeleži v zgodovini plačil v sistemu.
-### Primer 4: Dodajanje novega parkirišča (namizna aplikacija)
+Parkirnina je uspešno plačana, uporabnik vidi trajanje in stanje parkiranja v realnem času.
+
+---
+
+### Primer 4: Ogled statistike zasedenosti
 
 **Kaj želi uporabnik narediti:**  
-Upravitelj doda novo parkirišče v sistem prek administrativnega orodja.
+Pregledati zasedenost določenega parkirišča skozi čas, da se lažje odloči kdaj parkirati.
 
-**Koraki izvedbe:**
-1. V namizni aplikaciji izbere entiteto »ParkingLocation«.
-2. Privzeto se odpre obrazec za vnos podatkov.
-3. Izpolni naslednja polja: ime, naslov, opis, koordinate parkirišča ter način dostopa do lokacije.
-4. Klikne na gumb »Add Tariff«.
-5. Izpolni podatke za tarifo: tip tarife, trajanje, tip vozila, cena, enota cene.
-6. Klikne na gumb »Save«.
+**Koraki izvedbe:**  
+1. Uporabnik klikne na določeno parkirišče.  
+2. V spodnjem delu strani se prikaže graf zasedenosti (LineChart).  
+3. Uporabnik izbere časovno obdobje (od datuma – do datuma).  
+4. Izbere vrste mest (npr. invalidska, avtobusna).  
+5. Graf se osveži z novimi podatki.
 
 **Rezultat:**  
-Novo parkirišče skupaj z ustrezno tarifo je shranjeno v bazo MongoDB in postane vidno na zemljevidu v spletni aplikaciji.
+Uporabnik dobi vpogled v tipične vzorce zasedenosti in lahko prilagodi čas prihoda.
 
-### Primer 5: Scrape in uvoz podatkov v bazo
+---
+
+### Primer 5: Filtriranje parkirnih mest po tipu
 
 **Kaj želi uporabnik narediti:**  
-Uvoziti aktualne podatke o parkiriščih z javnega vira (npr. lpt.si).
+Najti parkirna mesta, ki ustrezajo določenemu tipu (npr. električna, invalidska).
 
-**Koraki izvedbe:**
-1. V namizni aplikaciji izbere zavihek »ParkingLocation«.
-2. Na levi strani klikne na gumb »Scraper«.
-3. Počaka nekaj sekund, da se pridobljeni podatki izpišejo v pregledni tabeli.
-4. Klikne na gumb »Upload All to DB«.
-5. Počaka, da se postopek zaključi (nekaj sekund).
-6. Sistem prikaže potrditveno sporočilo o uspešnem shranjevanju podatkov.
+**Koraki izvedbe:**  
+1. Uporabnik obišče zavihek »Vsa parkirišča«.  
+2. Označi filtre (npr. »električna« in »invalidska«).  
+3. Sistem osveži seznam lokacij glede na izbrane filtre.  
+4. Prikazane so le tiste lokacije, ki ustrezajo kriterijem.
 
 **Rezultat:**  
-Novi podatki o parkiriščih so uspešno shranjeni v bazo MongoDB in so takoj na voljo za prikaz v spletni aplikaciji.
+Uporabnik dobi prilagojen seznam relevantnih parkirišč, brez nepotrebnih informacij.
 
-
+---
